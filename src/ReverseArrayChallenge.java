@@ -3,7 +3,8 @@ import java.util.Arrays;
 public class ReverseArrayChallenge {
 
     public static void main(String[] args) {
-
+        int[] arr = {5,1,4,9,7};
+        reverseArray(arr);
     }
 
     private static void reverseArray(int[] array) {
